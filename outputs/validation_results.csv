@@ -1,0 +1,9 @@
+check,expected,observed,passed,detail
+shock1_top_driver_channel,paid_social,paid_social,True,"delta=$-52,669, share=59.3% of total change"
+shock1_top_driver_device,mobile,mobile,True,"delta=$-99,240, share=111.7% of total change"
+shock1_top_driver_region,europe,europe,True,"delta=$-67,097, share=75.5% of total change"
+shock2_top_driver_category,electronics,electronics,True,"delta=$387,276, share=99.0% of total change"
+shock2_top_funnel_driver,aov,aov,True,"contribution=$496,575"
+shock3_mix_attribution,"mix share > 70% of CVR change, mix effect negative","mix share=95.0%, mix=-0.487pp, rate=-0.025pp",True,total CVR change=-0.513pp
+shock4_data_quality_flag,paid_search missing on 2026-06-10 flagged,"is_complete=False, missing=[('2026-06-10', 'paid_search')]",True,
+reconciliation_week_pairs,parts sum to total change (error < $0.01 / 1e-9 CVR),max abs error=2.10e-09 over 50 week pairs x 6 decompositions,True,
